@@ -1,0 +1,55 @@
+# Build output
+**/bin/
+**/obj/
+**/out/
+**/AppPackages/
+**/publish/
+
+# .NET test / coverage
+[Tt]est[Rr]esults/
+*.coverage
+*.coveragexml
+.coverlet/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+*.nuget.props
+*.nuget.targets
+
+# IDE / editor
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userprefs
+*.swp
+*.DotSettings.user
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets / local config
+# launchSettings.json may contain API keys (LIARA_API_KEY, etc.).
+# Track a sanitized template separately if you need to share profiles.
+**/Properties/launchSettings.json
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+.env
+.env.*
+secrets.json
+
+# Logs / scratch
+*.log
+*.tmp
+*.pid
+*.pid.lock
+
+# Local-only files, not part of the submission
+CHANGELOG.md
+CLAUDE.md
